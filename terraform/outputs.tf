@@ -1,3 +1,4 @@
+# Project Bedrock root module outputs (non-sensitive, exported to grading.json)
 output "region" {
   description = "AWS region for Project Bedrock."
   value       = var.aws_region
