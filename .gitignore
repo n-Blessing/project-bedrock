@@ -1,0 +1,34 @@
+# Terraform local & emulator artifacts (never commit state or emulator override)
+**/.terraform/
+.terraform-emulator/
+terraform/.terraform-emulator/
+*.tfstate
+*.tfstate.*
+emulator.tfstate*
+terraform/emulator.tfstate*
+emulator_override.tf
+terraform/emulator_override.tf
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+.terraformrc
+terraform.rc
+
+# Never commit credentials, keys, or kubeconfigs
+*.pem
+*.key
+.env
+.env.*
+kubeconfig
+*.kubeconfig
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
